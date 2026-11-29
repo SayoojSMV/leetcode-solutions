@@ -97,8 +97,9 @@ My personal LeetCode solutions in C++.
 | 112 | Path Sum | Easy |
 | 118 | Pascal's Triangle | Easy |
 | 119 | Pascal's Triangle II | Easy |
+| 120 | Triangle | Medium |
 | 121 | Best Time to Buy and Sell Stock | Easy |
 | 125 | Valid Palindrome | Easy |
 | 136 | Single Number | Easy |
 
-Total Solved: **95**
+Total Solved: **96**
