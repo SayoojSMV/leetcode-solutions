@@ -99,7 +99,8 @@ My personal LeetCode solutions in C++.
 | 119 | Pascal's Triangle II | Easy |
 | 120 | Triangle | Medium |
 | 121 | Best Time to Buy and Sell Stock | Easy |
+| 122 | Best Time to Buy and Sell Stock II | Medium |
 | 125 | Valid Palindrome | Easy |
 | 136 | Single Number | Easy |
 
-Total Solved: **96**
+Total Solved: **97**
