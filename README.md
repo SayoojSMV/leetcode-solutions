@@ -96,6 +96,7 @@ My personal LeetCode solutions in C++.
 | 111 | Minimum Depth of Binary Tree | Easy |
 | 112 | Path Sum | Easy |
 | 113 | Path Sum II | Medium |
+| 114 | Flatten Binary Tree to Linked List | Medium |
 | 118 | Pascal's Triangle | Easy |
 | 119 | Pascal's Triangle II | Easy |
 | 120 | Triangle | Medium |
@@ -105,4 +106,4 @@ My personal LeetCode solutions in C++.
 | 128 | Longest Consecutive Sequence | Medium |
 | 136 | Single Number | Easy |
 
-Total Solved: **99**
+Total Solved: **100**
