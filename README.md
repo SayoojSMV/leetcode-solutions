@@ -91,6 +91,7 @@ My personal LeetCode solutions in C++.
 | 102 | Binary Tree Level Order Traversal | Medium |
 | 103 | Binary Tree Zigzag Level Order Traversal | Medium |
 | 104 | Maximum Depth of Binary Tree | Easy |
+| 105 | Construct Binary Tree from Preorder and Inorder Traversal | Medium |
 | 108 | Convert Sorted Array to Binary Search Tree | Easy |
 | 110 | Balanced Binary Tree | Easy |
 | 111 | Minimum Depth of Binary Tree | Easy |
@@ -106,4 +107,4 @@ My personal LeetCode solutions in C++.
 | 128 | Longest Consecutive Sequence | Medium |
 | 136 | Single Number | Easy |
 
-Total Solved: **100**
+Total Solved: **101**
