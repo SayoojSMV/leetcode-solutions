@@ -107,6 +107,7 @@ My personal LeetCode solutions in C++.
 | 122 | Best Time to Buy and Sell Stock II | Medium |
 | 125 | Valid Palindrome | Easy |
 | 128 | Longest Consecutive Sequence | Medium |
+| 130 | Surrounded Regions | Medium |
 | 136 | Single Number | Easy |
 
-Total Solved: **103**
+Total Solved: **104**
