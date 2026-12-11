@@ -110,6 +110,7 @@ My personal LeetCode solutions in C++.
 | 125 | Valid Palindrome | Easy |
 | 128 | Longest Consecutive Sequence | Medium |
 | 130 | Surrounded Regions | Medium |
+| 131 | Palindrome Partitioning | Medium |
 | 136 | Single Number | Easy |
 
-Total Solved: **106**
+Total Solved: **107**
