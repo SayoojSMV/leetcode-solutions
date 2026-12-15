@@ -110,10 +110,11 @@ My personal LeetCode solutions in C++.
 | 122 | Best Time to Buy and Sell Stock II | Medium |
 | 125 | Valid Palindrome | Easy |
 | 128 | Longest Consecutive Sequence | Medium |
+| 129 | Sum Root to Leaf Numbers | Medium |
 | 130 | Surrounded Regions | Medium |
 | 131 | Palindrome Partitioning | Medium |
 | 133 | Clone Graph | Medium |
 | 134 | Gas Station | Medium |
 | 136 | Single Number | Easy |
 
-Total Solved: **110**
+Total Solved: **111**
