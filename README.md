@@ -117,5 +117,6 @@ My personal LeetCode solutions in C++.
 | 134 | Gas Station | Medium |
 | 136 | Single Number | Easy |
 | 137 | Single Number II | Medium |
+| 138 | Copy List with Random Pointer | Medium |
 
-Total Solved: **112**
+Total Solved: **113**
