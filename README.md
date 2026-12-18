@@ -118,5 +118,6 @@ My personal LeetCode solutions in C++.
 | 136 | Single Number | Easy |
 | 137 | Single Number II | Medium |
 | 138 | Copy List with Random Pointer | Medium |
+| 139 | Word Break | Medium |
 
-Total Solved: **113**
+Total Solved: **114**
