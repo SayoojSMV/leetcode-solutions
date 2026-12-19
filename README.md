@@ -119,5 +119,6 @@ My personal LeetCode solutions in C++.
 | 137 | Single Number II | Medium |
 | 138 | Copy List with Random Pointer | Medium |
 | 139 | Word Break | Medium |
+| 146 | LRU Cache | Medium |
 
-Total Solved: **114**
+Total Solved: **115**
