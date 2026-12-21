@@ -120,6 +120,7 @@ My personal LeetCode solutions in C++.
 | 138 | Copy List with Random Pointer | Medium |
 | 139 | Word Break | Medium |
 | 141 | Linked List Cycle | Easy |
+| 142 | Linked List Cycle II | Medium |
 | 146 | LRU Cache | Medium |
 
-Total Solved: **116**
+Total Solved: **117**
