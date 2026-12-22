@@ -121,6 +121,7 @@ My personal LeetCode solutions in C++.
 | 139 | Word Break | Medium |
 | 141 | Linked List Cycle | Easy |
 | 142 | Linked List Cycle II | Medium |
+| 143 | Reorder List | Medium |
 | 146 | LRU Cache | Medium |
 
-Total Solved: **117**
+Total Solved: **118**
