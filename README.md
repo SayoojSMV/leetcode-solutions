@@ -123,5 +123,6 @@ My personal LeetCode solutions in C++.
 | 142 | Linked List Cycle II | Medium |
 | 143 | Reorder List | Medium |
 | 146 | LRU Cache | Medium |
+| 150 | Evaluate Reverse Polish Notation | Medium |
 
-Total Solved: **118**
+Total Solved: **119**
