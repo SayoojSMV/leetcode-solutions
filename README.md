@@ -125,5 +125,6 @@ My personal LeetCode solutions in C++.
 | 146 | LRU Cache | Medium |
 | 147 | Insertion Sort List | Medium |
 | 150 | Evaluate Reverse Polish Notation | Medium |
+| 152 | Maximum Product Subarray | Medium |
 
-Total Solved: **120**
+Total Solved: **121**
