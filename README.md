@@ -126,5 +126,6 @@ My personal LeetCode solutions in C++.
 | 147 | Insertion Sort List | Medium |
 | 150 | Evaluate Reverse Polish Notation | Medium |
 | 152 | Maximum Product Subarray | Medium |
+| 153 | Find Minimum in Rotated Sorted Array | Medium |
 
-Total Solved: **121**
+Total Solved: **122**
