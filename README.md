@@ -127,5 +127,6 @@ My personal LeetCode solutions in C++.
 | 150 | Evaluate Reverse Polish Notation | Medium |
 | 152 | Maximum Product Subarray | Medium |
 | 153 | Find Minimum in Rotated Sorted Array | Medium |
+| 155 | Min Stack | Medium |
 
-Total Solved: **122**
+Total Solved: **123**
