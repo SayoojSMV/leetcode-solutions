@@ -122,6 +122,7 @@ My personal LeetCode solutions in C++.
 | 141 | Linked List Cycle | Easy |
 | 142 | Linked List Cycle II | Medium |
 | 143 | Reorder List | Medium |
+| 144 | Binary Tree Preorder Traversal | Easy |
 | 146 | LRU Cache | Medium |
 | 147 | Insertion Sort List | Medium |
 | 150 | Evaluate Reverse Polish Notation | Medium |
@@ -130,4 +131,4 @@ My personal LeetCode solutions in C++.
 | 155 | Min Stack | Medium |
 | 162 | Find Peak Element | Medium |
 
-Total Solved: **124**
+Total Solved: **125**
