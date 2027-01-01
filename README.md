@@ -130,6 +130,7 @@ My personal LeetCode solutions in C++.
 | 152 | Maximum Product Subarray | Medium |
 | 153 | Find Minimum in Rotated Sorted Array | Medium |
 | 155 | Min Stack | Medium |
+| 160 | Intersection of Two Linked Lists | Easy |
 | 162 | Find Peak Element | Medium |
 
-Total Solved: **126**
+Total Solved: **127**
