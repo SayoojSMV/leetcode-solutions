@@ -132,5 +132,6 @@ My personal LeetCode solutions in C++.
 | 155 | Min Stack | Medium |
 | 160 | Intersection of Two Linked Lists | Easy |
 | 162 | Find Peak Element | Medium |
+| 164 | Maximum Gap | Medium |
 
-Total Solved: **127**
+Total Solved: **128**
